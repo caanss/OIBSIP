@@ -1,24 +1,29 @@
-# OIBSIP
-# Oasis Infobyte - Data Analytics Internship
+# Retail Sales EDA
 
-Hi, I'm Cansu!
+**Oasis Infobyte | Data Analytics Internship – Level 1**
 
-This repository is where I'll be sharing the projects I work on during my Data Analytics internship at Oasis Infobyte.
+This notebook contains an exploratory data analysis of a retail sales dataset as part of the Oasis Infobyte internship tasks.
 
-I'll be using Python to explore datasets, clean and analyze data, create visualizations, and see what insights I can find along the way.
+The dataset includes 1,000 transactions with information about sales, product categories, and customer demographics.
 
-## Projects
+The analysis covers:
+- Data exploration and descriptive statistics
+- Monthly and quarterly sales trends
+- Sales by product category
+- Customer behavior by age and gender
+- Correlation analysis and visualizations
+- Key findings and business recommendations
 
-I'll add my projects here as I complete them, along with the code, results, and a short explanation of what I learned.
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
-## Tools
+### Main Findings
 
-- Python
-- Pandas & NumPy
-- Matplotlib & Seaborn
-- Jupyter Notebook
-- Scikit-learn
+Electronics generated the highest revenue, while Clothing had the highest number of transactions.
 
-## About Me
+High-value transactions accounted for a large share of total revenue, and monthly sales showed noticeable differences throughout 2023.
 
-I have a background in psychology and recently completed a Data Analytics & AI training program. I'm interested in understanding patterns in data and using them to answer real-world questions.
+Since the dataset does not contain individual product IDs, the analysis focuses on product categories rather than individual products.
+
+### How to Run
+
+Open `Retail_Sales_EDA.ipynb` in Google Colab and run all cells. The dataset is loaded directly from the GitHub repository.
